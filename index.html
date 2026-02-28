@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>超燃打地鼠 - 解压刺激小游戏</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <header class="game-header">
+            <h1>🔥 超燃打地鼠 🔥</h1>
+            <div class="game-stats">
+                <div class="stat-item">
+                    <span class="stat-label">分数:</span>
+                    <span class="stat-value" id="score">0</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-label">时间:</span>
+                    <span class="stat-value" id="time">60</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-label">级别:</span>
+                    <span class="stat-value" id="level">1</span>
+                </div>
+            </div>
+        </header>
+        
+        <div class="game-board" id="gameBoard">
+            <!-- 地鼠洞将通过JavaScript生成 -->
+        </div>
+        
+        <div class="game-controls">
+            <button class="btn btn-primary" id="startBtn">开始游戏</button>
+            <button class="btn btn-secondary" id="resetBtn">重置游戏</button>
+        </div>
+        
+        <div class="game-over" id="gameOver">
+            <h2>游戏结束!</h2>
+            <p>最终得分: <span id="finalScore">0</span></p>
+            <p>最高级别: <span id="finalLevel">1</span></p>
+            <button class="btn btn-primary" id="restartBtn">再玩一次</button>
+        </div>
+    </div>
+    
+    <script src="game.js"></script>
+</body>
+</html>
